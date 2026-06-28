@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@keyframes laserScan {
+  0% { transform: translateY(-10%) scaleY(1); opacity: 0.2; }
+  50% { opacity: 1; filter: drop-shadow(0 0 15px rgba(34,211,238,0.8)); }
+  100% { transform: translateY(220%) scaleY(1); opacity: 0.2; }
+}
+
+@keyframes gridScroll {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 40px; }
+}
+
+@keyframes borderRotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes movingGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes borderMove {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+
+@keyframes auraBreath {
+  0%, 100% { opacity: 0.15; filter: blur(40px); transform: scale(1); }
+  50% { opacity: 0.35; filter: blur(60px); transform: scale(1.15); }
+}
+
+/* Custom class styles */
+.cyber-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  animation: gridScroll 12s linear infinite;
+}
+
+.laser-scanner-line {
+  animation: laserScan 2.5s ease-in-out infinite;
+}
+
+.floating-element {
+  animation: float 6s ease-in-out infinite;
+}
+
+.glow-btn-purple {
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.4);
+}
+.glow-btn-cyan {
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.4);
+}
+.glow-btn-green {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+}
+.glow-btn-yellow {
+  box-shadow: 0 0 15px rgba(234, 179, 8, 0.4);
+}
+
+.glass-morphic {
+  background: rgba(10, 10, 22, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-morphic-glow {
+  background: rgba(15, 10, 32, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Moving flash lines around tables, inputs, cards */
+.moving-border-purple {
+  background: linear-gradient(90deg, #a855f7, #ec4899, #3b82f6, #a855f7);
+  background-size: 300% 300%;
+  animation: movingGlow 3s linear infinite;
+}
+
+.moving-border-cyan {
+  background: linear-gradient(90deg, #06b6d4, #3b82f6, #10b981, #06b6d4);
+  background-size: 300% 300%;
+  animation: movingGlow 3s linear infinite;
+}
+
+.moving-border-green {
+  background: linear-gradient(90deg, #10b981, #f59e0b, #06b6d4, #10b981);
+  background-size: 300% 300%;
+  animation: movingGlow 3s linear infinite;
+}
+
+.moving-border-yellow {
+  background: linear-gradient(90deg, #eab308, #ef4444, #f97316, #eab308);
+  background-size: 300% 300%;
+  animation: movingGlow 3s linear infinite;
+}
+
+.moving-border-rainbow {
+  background: linear-gradient(90deg, #a855f7, #06b6d4, #10b981, #eab308, #a855f7);
+  background-size: 400% 400%;
+  animation: movingGlow 4s linear infinite;
+}
+
+.aura-blur-purple {
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.25) 0%, transparent 70%);
+  animation: auraBreath 8s ease-in-out infinite;
+}
+
+.aura-blur-cyan {
+  background: radial-gradient(circle, rgba(6, 182, 212, 0.25) 0%, transparent 70%);
+  animation: auraBreath 8s ease-in-out infinite;
+}
+
+.aura-blur-green {
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.25) 0%, transparent 70%);
+  animation: auraBreath 10s ease-in-out infinite;
+}
+
+.aura-blur-yellow {
+  background: radial-gradient(circle, rgba(234, 179, 8, 0.2) 0%, transparent 70%);
+  animation: auraBreath 9s ease-in-out infinite;
+}
+
+.glow-text-cyan {
+  text-shadow: 0 0 8px rgba(6, 182, 212, 0.8), 0 0 20px rgba(6, 182, 212, 0.3);
+}
+
+.glow-text-purple {
+  text-shadow: 0 0 8px rgba(168, 85, 247, 0.8), 0 0 20px rgba(168, 85, 247, 0.3);
+}
+
+.glow-text-green {
+  text-shadow: 0 0 8px rgba(16, 185, 129, 0.8), 0 0 20px rgba(16, 185, 129, 0.3);
+}
+
+.glow-text-yellow {
+  text-shadow: 0 0 8px rgba(234, 179, 8, 0.8), 0 0 20px rgba(234, 179, 8, 0.3);
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(10, 10, 20, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.3);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.6);
+}
+
+/* Blinking text effect for rare items */
+.blink-text {
+  animation: blink-light 2s infinite;
+}
+
+@keyframes blink-light {
+  0%, 100% { opacity: 1; text-shadow: 0 0 10px rgba(251, 191, 36, 0.8); }
+  50% { opacity: 0.7; text-shadow: 0 0 3px rgba(251, 191, 36, 0.3); }
+}
